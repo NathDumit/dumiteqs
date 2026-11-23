@@ -107,3 +107,9 @@ temp/
 
 # Claude Code (configurações locais podem conter segredos)
 .claude/
+
+# Segredos e ambientes locais
+.env.*
+!.env.example
+*.pem
+*.key
