@@ -113,3 +113,9 @@ temp/
 !.env.example
 *.pem
 *.key
+
+# Segurança e caches
+__pycache__/
+*.pyc
+.venv/
+venv/
